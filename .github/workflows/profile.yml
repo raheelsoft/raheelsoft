@@ -1,0 +1,31 @@
+name: Build profile
+on:
+  workflow_dispatch:
+  push:
+    paths: ["build/**", ".github/workflows/profile.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools
+      - name: Fetch the portfolio fonts
+        run: |
+          mkdir -p build/fonts
+          for f in "Fraunces:wght@600" "Figtree:wght@400" "Figtree:wght@600"; do
+            n=$(echo "$f" | tr ':@' '__')
+            url=$(curl -sf "https://fonts.googleapis.com/css2?family=$f" | grep -o 'https://fonts.gstatic.com[^)]*\.ttf' | head -1)
+            curl -sf -o "build/fonts/$n.ttf" "$url"
+          done
+      - run: python build/build.py
+      - name: Commit the result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || (git commit -m "Build profile artwork" && git push)
