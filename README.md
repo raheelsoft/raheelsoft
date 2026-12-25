@@ -1,35 +1,28 @@
-# Hi, I'm Raheel Butt
+<a href="https://raheel-butt.vercel.app/"><img src="assets/hero.svg" alt="Raheel Butt, Associate Architect at Pikes Soft. I build products from the database to the screen. Open to remote roles." width="100%"></a>
 
-**Associate Architect at Pikes Soft** · Lahore, Pakistan (UTC+5) · Open to remote senior and lead roles
+<p align="center">
+  <a href="https://raheel-butt.vercel.app/"><img src="assets/btn-portfolio.svg" alt="View portfolio" height="42"></a>
+  <a href="https://raheel-butt.vercel.app/Raheel-Butt-CV.pdf"><img src="assets/btn-cv.svg" alt="Download CV" height="42"></a>
+  <a href="https://www.linkedin.com/in/raheel-butt-fullstack-ai-engineer"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
+  <a href="https://medium.com/@buttraheel6"><img src="assets/btn-medium.svg" alt="Medium" height="42"></a>
+</p>
 
-I build products from the database to the screen: Node.js and NestJS back ends, React, Next.js and React Native front ends, and the AWS infrastructure under them.
-
-[Portfolio](https://raheel-butt.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/raheel-butt-fullstack-ai-engineer) · [Medium](https://medium.com/@buttraheel6)
-
-## Highlights
-
-- 7+ years building software, leading cross-functional teams since 2022
-- 99.9% uptime on payment flows built with AWS SQS and Lambda
-- About 70% shorter release cycles with automated CI/CD
-- $100K+ processed by a digital gifting platform whose team I led
+<img src="assets/metrics.svg" alt="7+ years building software, 99.9% uptime on payment flows, about 70% shorter release cycles, $100K+ processed by a platform I led" width="100%">
 
 ## Selected work
 
-- **Digital Gifting Platform** – React Native, Node.js, Stripe, AWS SQS and Lambda, Strapi
-- **Real Estate CRM** – NestJS, Prisma, PostgreSQL, BullMQ, Next.js
-- **Hospital Operations Platform** – NestJS, Next.js, React Native, AWS Rekognition
-- **E-Procurement Platform** – NestJS, Next.js, PostgreSQL, Sage 300 ERP
-- **Ticket-to-Release Pipeline for AI Agents** – Claude Code plugin with checked stages
-
-Case studies are on [my portfolio](https://raheel-butt.vercel.app/).
+<p align="center">
+  <a href="https://raheel-butt.vercel.app/work/digital-gifting"><img src="assets/card-digital-gifting.svg" alt="Digital Gifting Platform. Send, receive and track digital gifts in real time, with real money behind each one." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/real-estate-crm"><img src="assets/card-real-estate-crm.svg" alt="Real Estate CRM. A brokerage CRM covering leads, listings, viewings, attendance and leave." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/hospital-operations"><img src="assets/card-hospital-operations.svg" alt="Hospital Operations Platform. Attendance, vehicle workshop and accommodation maintenance for one healthcare client." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/ticket-to-release"><img src="assets/card-ticket-to-release.svg" alt="Ticket-to-Release for AI Agents. A Claude Code plugin that carries a tracker ticket all the way to accepted work." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/e-procurement"><img src="assets/card-e-procurement.svg" alt="E-Procurement Platform. Purchase requests, bidding and multi-level approvals, synced with the ERP." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/lab-reports"><img src="assets/card-lab-reports.svg" alt="DigiLab Lab Reports. Digitized the full lab report lifecycle for a clinical client." width="49%"></a>
+</p>
 
 ## Stack
 
-**Back end:** TypeScript, Node.js, NestJS, Express.js, REST, GraphQL, Prisma, TypeORM, Kafka, BullMQ, Strapi\
-**Front end and mobile:** React, Next.js, React Native, Redux, React Query, Tailwind CSS\
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase\
-**Cloud and DevOps:** AWS (Lambda, SQS, SNS, EC2, RDS, S3, SSM, CloudWatch, CodePipeline), Docker, Terraform, GitHub Actions, Jenkins\
-**AI engineering:** LLM integrations, agentic workflows, Claude Code plugins
+<img src="assets/stack.svg" alt="TypeScript, Node.js, NestJS, React, Next.js, React Native, PostgreSQL, MongoDB, Redis, AWS, Terraform, GitHub Actions, LLM integrations" width="100%">
 
 ## Writing
 
@@ -40,4 +33,4 @@ Case studies are on [my portfolio](https://raheel-butt.vercel.app/).
 
 ## Certification
 
-[Claude Certified Architect – Foundations](https://www.credly.com/badges/bebf08f4-495d-4f74-9406-bdeb68fb9a3b/linked_in_profile) (Sep 2026)
+[Claude Certified Architect – Foundations](https://www.credly.com/badges/bebf08f4-495d-4f74-9406-bdeb68fb9a3b/linked_in_profile), September 2026
