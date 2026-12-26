@@ -66,12 +66,12 @@ def hero():
     b.append(f'<rect x="56" y="52" width="232" height="36" rx="18" fill="{NAVY2}" stroke="{LINE}"/>'
              f'<circle class="pulse" cx="78" cy="70" r="6" fill="{GOLD}"/>')
     b.append(text("Open to remote roles", 94, 76, 17, CREAM, "s"))
-    for i, line in enumerate(["I build products from", "the database to", "the screen."]):
+    for i, line in enumerate(["I turn AI agents into", "a delivery pipeline", "you can trust."]):
         b.append(text(line, 54, 170 + i * 62, 54, GOLD if i == 2 else CREAM, "serif"))
     b.append(text("Raheel Butt, Associate Architect at Pikes Soft", 56, 354, 21, CREAM, "s"))
     b.append(text("Lahore, Pakistan (UTC+5)", 56, 384, 18, MUTE))
-    nodes = [("React apps", "Web and mobile"), ("REST API", "Signed and typed"), ("NestJS service", "Roles and audit logs"),
-             ("Job queue", "Async workflows"), ("Workers", "Retry safely"), ("PostgreSQL", "Prisma or TypeORM")]
+    nodes = [("Ticket", "Triage first"), ("Planner", "Plan, then check it"), ("Build agent", "State on disk"),
+             ("Gates", "Checks must pass"), ("Reviewer", "Unbiased review"), ("Release", "Merge and accept")]
     pos = [(672, 62), (920, 62), (920, 176), (672, 176), (672, 290), (920, 290)]
     path = "M780 100 H1028 V214 H780 V328 H1028"
     b.append(f'<path d="{path}" fill="none" stroke="{LINE}" stroke-width="2"/>'
@@ -81,7 +81,7 @@ def hero():
         b.append(text(t, x + 108, y + 34, 20, CREAM, "s", "middle"))
         b.append(text(sub, x + 108, y + 58, 14, MUTE, "r", "middle"))
     svg("hero.svg", 1200, 420, "".join(b),
-        "Raheel Butt, Associate Architect at Pikes Soft, open to remote roles. I build products from the database to the screen.",
+        "Raheel Butt, Associate Architect at Pikes Soft, open to remote roles. I turn AI agents into a delivery pipeline you can trust.",
         ".flow{stroke-dasharray:44 1400;animation:run 6s linear infinite}@keyframes run{from{stroke-dashoffset:44}to{stroke-dashoffset:-800}}"
         ".pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}")
 
@@ -169,11 +169,11 @@ def card(slug, hue, title, domain, summary, flow):
 
 def stack():
     groups = [
+        ("AI engineering", ["LLM integrations", "Agentic workflows", "Claude Code plugins"]),
         ("Back end", ["TypeScript", "Node.js", "NestJS", "Express.js", "GraphQL", "Prisma", "TypeORM", "Kafka", "Async workflows", "Strapi"]),
         ("Front end and mobile", ["React", "Next.js", "React Native", "Redux", "React Query", "Tailwind CSS"]),
         ("Data", ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Firebase", "Supabase"]),
         ("Cloud and DevOps", ["AWS Lambda", "SQS", "SNS", "EC2", "RDS", "S3", "CloudWatch", "Docker", "Terraform", "GitHub Actions", "Jenkins"]),
-        ("AI engineering", ["LLM integrations", "Agentic workflows", "Claude Code plugins"]),
     ]
     b, y = [], 30
     for name, chips in groups:
@@ -204,7 +204,7 @@ def readme():
     for name, label, _, primary in buttons:
         button(name, label, primary)
     img = lambda src, alt, w: f'<img src="assets/{src}" alt="{alt}" width="{w}">'
-    md = [f'<a href="{SITE}/">{img("hero.svg", "Raheel Butt, Associate Architect at Pikes Soft. I build products from the database to the screen. Open to remote roles.", "100%")}</a>',
+    md = [f'<a href="{SITE}/">{img("hero.svg", "Raheel Butt, Associate Architect at Pikes Soft. I turn AI agents into a delivery pipeline you can trust. Open to remote roles.", "100%")}</a>',
           "",
           '<p align="center">\n' + "\n".join(f'  <a href="{u}"><img src="assets/btn-{n}.svg" alt="{l}" height="42"></a>' for n, l, u, _ in buttons) + "\n</p>",
           "",
@@ -212,7 +212,10 @@ def readme():
           "", "## Selected work", "", '<p align="center">']
     for slug, _, title, _, summary, _ in PROJECTS:
         md.append(f'  <a href="{SITE}/work/{slug}">{img(f"card-{slug}.svg", title + ". " + summary, "49%")}</a>')
-    md += ["</p>", "", "## Stack", "",
+    md += ["</p>", "",
+           "The AWS CI/CD skill is public: [code on GitHub](https://github.com/raheelsoft/agent-skills), "
+           "[@raheelsoft/agent-skills on npm](https://www.npmjs.com/package/@raheelsoft/agent-skills).",
+           "", "## Stack", "",
            img("stack.svg", "TypeScript, Node.js, NestJS, React, Next.js, React Native, PostgreSQL, MongoDB, Redis, AWS, Terraform, GitHub Actions, LLM integrations", "100%"),
            "", "## Writing", ""]
     md += [f"- [{t}]({MEDIUM}/{s})" for t, s in [
