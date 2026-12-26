@@ -12,13 +12,14 @@
 ## Selected work
 
 <p align="center">
+  <a href="https://raheel-butt.vercel.app/work/ai-saas-platform"><img src="assets/card-ai-saas-platform.svg" alt="Multi-tenant AI SaaS Platform. An AI product for businesses, in development. Details stay private until launch." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/ticket-to-release"><img src="assets/card-ticket-to-release.svg" alt="Ticket-to-Release for AI Agents. A Claude Code plugin that carries a tracker ticket all the way to accepted work." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/aws-delivery"><img src="assets/card-aws-delivery.svg" alt="AWS CI/CD and Security Automation. A Claude Code skill that provisions AWS and ships Node.js apps safely." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/digital-gifting"><img src="assets/card-digital-gifting.svg" alt="Digital Gifting Platform. Send, receive and track digital gifts in real time, with real money behind each one." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/real-estate-crm"><img src="assets/card-real-estate-crm.svg" alt="Real Estate CRM. A brokerage CRM covering leads, listings, viewings, attendance and leave." width="49%"></a>
-  <a href="https://raheel-butt.vercel.app/work/hospital-operations"><img src="assets/card-hospital-operations.svg" alt="Hospital Operations Platform. Attendance, vehicle workshop and accommodation maintenance for one healthcare client." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/discovery-town"><img src="assets/card-discovery-town.svg" alt="Discovery Town Booking Platform. Bookings, memberships, waivers and shop sales for a family play venue." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/maas-ubuntu"><img src="assets/card-maas-ubuntu.svg" alt="MaaS Ubuntu Server Provisioning. Bootstraps a new server and installs an OS and applications on it, like launching an EC2 instance." width="49%"></a>
-  <a href="https://raheel-butt.vercel.app/work/ticket-to-release"><img src="assets/card-ticket-to-release.svg" alt="Ticket-to-Release for AI Agents. A Claude Code plugin that carries a tracker ticket all the way to accepted work." width="49%"></a>
-  <a href="https://raheel-butt.vercel.app/work/ai-saas-platform"><img src="assets/card-ai-saas-platform.svg" alt="Multi-tenant AI SaaS Platform. An AI product for businesses, in development. Details stay private until launch." width="49%"></a>
+  <a href="https://raheel-butt.vercel.app/work/hospital-operations"><img src="assets/card-hospital-operations.svg" alt="Hospital Operations Platform. Attendance, vehicle workshop and accommodation maintenance for one healthcare client." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/e-procurement"><img src="assets/card-e-procurement.svg" alt="E-Procurement Platform. Purchase requests, bidding and multi-level approvals, synced with the ERP." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/lab-reports"><img src="assets/card-lab-reports.svg" alt="DigiLab Lab Reports. Digitized the full lab report lifecycle for a clinical client." width="49%"></a>
 </p>
