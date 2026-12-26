@@ -71,7 +71,7 @@ def hero():
     b.append(text("Raheel Butt, Associate Architect at Pikes Soft", 56, 354, 21, CREAM, "s"))
     b.append(text("Lahore, Pakistan (UTC+5)", 56, 384, 18, MUTE))
     nodes = [("React apps", "Web and mobile"), ("REST API", "Signed and typed"), ("NestJS service", "Roles and audit logs"),
-             ("BullMQ", "Jobs on Redis"), ("Workers", "Retry safely"), ("PostgreSQL", "Prisma or TypeORM")]
+             ("Job queue", "Async workflows"), ("Workers", "Retry safely"), ("PostgreSQL", "Prisma or TypeORM")]
     pos = [(672, 62), (920, 62), (920, 176), (672, 176), (672, 290), (920, 290)]
     path = "M780 100 H1028 V214 H780 V328 H1028"
     b.append(f'<path d="{path}" fill="none" stroke="{LINE}" stroke-width="2"/>'
@@ -157,7 +157,7 @@ def card(slug, hue, title, domain, summary, flow):
 
 def stack():
     groups = [
-        ("Back end", ["TypeScript", "Node.js", "NestJS", "Express.js", "GraphQL", "Prisma", "TypeORM", "Kafka", "BullMQ", "Strapi"]),
+        ("Back end", ["TypeScript", "Node.js", "NestJS", "Express.js", "GraphQL", "Prisma", "TypeORM", "Kafka", "Async workflows", "Strapi"]),
         ("Front end and mobile", ["React", "Next.js", "React Native", "Redux", "React Query", "Tailwind CSS"]),
         ("Data", ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Firebase", "Supabase"]),
         ("Cloud and DevOps", ["AWS Lambda", "SQS", "SNS", "EC2", "RDS", "S3", "CloudWatch", "Docker", "Terraform", "GitHub Actions", "Jenkins"]),
