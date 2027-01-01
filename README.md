@@ -1,4 +1,4 @@
-<a href="https://raheel-butt.vercel.app/"><img src="assets/hero.svg" alt="Raheel Butt, Associate Architect at Pikes Soft. I build products from the database to the screen. Open to remote roles." width="100%"></a>
+<a href="https://raheel-butt.vercel.app/"><img src="assets/hero.svg" alt="Raheel Butt, Associate Architect at Pikes Soft. I turn AI agents into a delivery pipeline you can trust. Open to remote roles." width="100%"></a>
 
 <p align="center">
   <a href="https://raheel-butt.vercel.app/"><img src="assets/btn-portfolio.svg" alt="View portfolio" height="42"></a>
@@ -23,6 +23,8 @@
   <a href="https://raheel-butt.vercel.app/work/e-procurement"><img src="assets/card-e-procurement.svg" alt="E-Procurement Platform. Purchase requests, bidding and multi-level approvals, synced with the ERP." width="49%"></a>
   <a href="https://raheel-butt.vercel.app/work/lab-reports"><img src="assets/card-lab-reports.svg" alt="DigiLab Lab Reports. Digitized the full lab report lifecycle for a clinical client." width="49%"></a>
 </p>
+
+The AWS CI/CD skill is public: [code on GitHub](https://github.com/raheelsoft/agent-skills), [@raheelsoft/agent-skills on npm](https://www.npmjs.com/package/@raheelsoft/agent-skills).
 
 ## Stack
 
